@@ -15,8 +15,8 @@ I believe the future of programming comes down to *constraints and architecture*
 
 ## Open source
 
-- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · Contributor ([24+ merged PRs](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3AQiuner+is%3Amerged)) across core architecture & durability, desktop/Windows stability, cross-platform mobile chat prototyping, and web learning experience.
-- **DeepSeek Harness (DSH)** · Contributor to [**dsh-desktop**](https://github.com/anywhere-labs/dsh-desktop) (architecture, plugin ecosystem, stability), [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI), and [**dsh-web**](https://github.com/zhu1090093659/dsh-web).
+- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · Core contributor working on core architecture & durability, desktop/Windows stability, cross-platform mobile chat prototyping, and web learning experience.
+- **DeepSeek Harness (DSH)** · Core contributor to [**dsh-desktop**](https://github.com/anywhere-labs/dsh-desktop) (architecture, plugin ecosystem, stability), and contributor to [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) and [**dsh-web**](https://github.com/zhu1090093659/dsh-web).
 
 ## Selected projects
 
@@ -37,8 +37,8 @@ I believe the future of programming comes down to *constraints and architecture*
 
 #### 开源贡献
 
-- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · 核心贡献者（[已合并 24+ PR](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3AQiuner+is%3Amerged)），覆盖底层架构与容错优化、桌面端/Windows 稳定性、跨端移动聊天原型及 Web 学习体验打磨。
-- **DeepSeek Harness（DSH）** · 参与 [**dsh-desktop**](https://github.com/anywhere-labs/dsh-desktop) 桌面端架构、插件生态与稳定性建设，同时为 [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) 与 [**dsh-web**](https://github.com/zhu1090093659/dsh-web) 贡献代码。
+- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · 核心贡献者，覆盖底层架构与容错优化、桌面端/Windows 稳定性、跨端移动聊天原型及 Web 学习体验打磨。
+- **DeepSeek Harness（DSH）** · 核心贡献者，参与 [**dsh-desktop**](https://github.com/anywhere-labs/dsh-desktop) 桌面端架构、插件生态与稳定性建设，同时为 [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) 与 [**dsh-web**](https://github.com/zhu1090093659/dsh-web) 贡献代码。
 
 #### 我的项目
 
