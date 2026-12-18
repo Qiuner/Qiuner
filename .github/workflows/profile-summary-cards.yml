@@ -16,29 +16,26 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      CARD: profile-summary-card-output/github/3-stats.svg
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7.0.1
 
-      - name: Generate profile summary cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
-        with:
-          USERNAME: Qiuner
-          BRANCH_NAME: main
-          UTC_OFFSET: 8
-          AUTO_PUSH: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          THEME: github
+      - name: Generate only the GitHub stats card
+        run: |
+          curl --fail --silent --show-error --location \
+            'https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Qiuner&theme=github' \
+            --output "$CARD"
 
       - name: Embed avatar in stats card
         run: python .github/scripts/embed_stats_avatar.py
 
       - name: Commit and push if changed
         run: |
-          git diff --quiet && exit 0
+          git add -- "$CARD"
+          git diff --cached --quiet && exit 0
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          git add profile-summary-card-output README.md
-          git commit -m "Update profile summary cards"
+          git commit -m "Update GitHub stats card"
           git push
