@@ -9,39 +9,41 @@
 
 **AI-focused developer and multi-platform tech blogger.**
 
-I believe the future of programming comes down to *constraints and architecture*. I want AI to show me how it understands the system and what it plans to change, then wait for my go-ahead before writing code.<br clear="right" />
+I believe the future of programming comes down to *constraints and architecture*: AI should show its understanding and change plan before writing code, and humans should approve that plan.
 
-## Open source contributions
+<br clear="right" />
 
-[**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · A personalized AI tutor. I built a [mobile chat prototype](https://github.com/HKUDS/DeepTutor/pull/2915) for iOS and Android, added [in-chat audio playback](https://github.com/HKUDS/DeepTutor/pull/3673), and fixed [objective highlighting](https://github.com/HKUDS/DeepTutor/pull/3675) in Mastery Path.
+## Open source
 
-**DeepSeek Harness (DSH)** · I work on [dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) architecture, plugins, and stability. I also contribute to [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) and [dsh-web](https://github.com/zhu1090093659/dsh-web).
+- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · Contributor ([24+ merged PRs](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3AQiuner+is%3Amerged)) across core architecture & durability, desktop/Windows stability, cross-platform mobile chat prototyping, and web learning experience.
+- **DeepSeek Harness (DSH)** · Contributor to [**dsh-desktop**](https://github.com/anywhere-labs/dsh-desktop) (architecture, plugin ecosystem, stability), [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI), and [**dsh-web**](https://github.com/zhu1090093659/dsh-web).
 
 ## Selected projects
 
-- [**Birdview**](https://github.com/Qiuner/birdview) brings architecture-first coding to AI agents with a map you can review before each change.
-- [**claude-nexus**](https://github.com/Qiuner/claude-nexus) adds folders, timeline navigation, and chat export to Claude.
-- [**ai-application-roadmap**](https://github.com/Qiuner/ai-application-roadmap) is my bilingual record of how AI tools evolve and how people use them.
+| Project | What it is |
+|---|---|
+| [**Birdview**](https://github.com/Qiuner/birdview) | Architecture-first Coding — maps system understanding, constraints, and change scope for human review before AI writes code |
+| [**claude-nexus**](https://github.com/Qiuner/claude-nexus) | Adds folders, timeline navigation, and chat export to noticeably improve the everyday Claude experience |
+| [**ai-application-roadmap**](https://github.com/Qiuner/ai-application-roadmap) | Bilingual observations and reflections on how AI applications evolve and compete |
 
 <details>
 <summary>中文介绍</summary>
 
 ### 你好，我是 Qiuner 👋
 
-我是专注 AI 的开发者，也在多个平台写技术博客。
+专注 AI 领域的开发者和多平台技术博主。
 
-我相信，编程的未来取决于**约束与架构**。在 AI 写代码前，我想先看清它如何理解整个系统、打算改哪里、为什么改。等我确认方案后，AI 再动手。
+我相信，编程的未来归根结底在于**约束与架构**：AI 应该先展示它对项目的理解和改动计划，由人确认后再编写代码。
 
 #### 开源贡献
 
-[**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · 一款个性化 AI 家教。我为它开发了支持 iOS 和 Android 的[移动端聊天原型](https://github.com/HKUDS/DeepTutor/pull/2915)，让用户能[直接在对话里播放音频](https://github.com/HKUDS/DeepTutor/pull/3673)，也修复了学习和复习时[高亮目标不准确](https://github.com/HKUDS/DeepTutor/pull/3675)的问题。
-
-**DeepSeek Harness（DSH）** · 我参与了 [dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) 的架构设计、插件开发和稳定性改进，也为 [dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) 和 [dsh-web](https://github.com/zhu1090093659/dsh-web) 贡献过代码。
+- [**HKUDS/DeepTutor**](https://github.com/HKUDS/DeepTutor) · 核心贡献者（[已合并 24+ PR](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3AQiuner+is%3Amerged)），覆盖底层架构与容错优化、桌面端/Windows 稳定性、跨端移动聊天原型及 Web 学习体验打磨。
+- **DeepSeek Harness（DSH）** · 参与 [**dsh-desktop**](https://github.com/anywhere-labs/dsh-desktop) 桌面端架构、插件生态与稳定性建设，同时为 [**dsh-TUI**](https://github.com/ccch1mneyyy/dsh-TUI) 与 [**dsh-web**](https://github.com/zhu1090093659/dsh-web) 贡献代码。
 
 #### 我的项目
 
-- [**Birdview**](https://github.com/Qiuner/birdview) 把系统架构、约束和计划改动的范围画在一张图上，方便在写代码前审阅 AI 的方案。
-- [**claude-nexus**](https://github.com/Qiuner/claude-nexus) 为 Claude 加入文件夹管理、时间线导航和对话导出，解决我日常使用中的不便。
-- [**ai-application-roadmap**](https://github.com/Qiuner/ai-application-roadmap) 用中英双语记录我对 AI 应用演变和实际用法的观察。
+- [**Birdview**](https://github.com/Qiuner/birdview) · 践行 Architecture-first Coding：让 AI 在动手前先把系统理解、约束与改动范围画清楚，由人审阅确认后再实现。
+- [**claude-nexus**](https://github.com/Qiuner/claude-nexus) · 为 Claude 加入文件夹管理、时间线导航与对话导出，切切实实改善日常使用体验。
+- [**ai-application-roadmap**](https://github.com/Qiuner/ai-application-roadmap) · 中英双语记录我对 AI 时代「百家争鸣，你方唱罢我登场」现象的持续观察与思考。
 
 </details>
